@@ -1,0 +1,1 @@
+var o=matchMedia("(prefers-reduced-motion: reduce)").matches,a=matchMedia("(pointer: coarse)").matches,c=(e,t=0,r=1)=>Math.min(r,Math.max(t,e)),n=e=>(e=c(e),e*e*(3-2*e)),s=()=>{try{return!!document.createElement("canvas").getContext("webgl2")}catch{return!1}};export{o as a,a as b,c,n as d,s as e};

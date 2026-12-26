@@ -1,0 +1,1 @@
+import{a as i,b as p,c as r}from"./c-SGCOHKNF.js";import"./c-XONODKNA.js";var t=document.querySelector("#paper");t&&!i&&!p&&addEventListener("pointermove",o=>{let e=t.getBoundingClientRect();t.style.setProperty("--tx",r((o.clientX-e.left)/e.width-.5,-1,1)),t.style.setProperty("--ty",r((o.clientY-e.top)/e.height-.5,-1,1))},{passive:!0});
