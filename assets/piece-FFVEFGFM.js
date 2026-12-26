@@ -1,0 +1,1 @@
+import{e as a}from"./c-SGCOHKNF.js";import{a as t}from"./c-XONODKNA.js";var r=t(document.documentElement.dataset.piece),o=document.querySelector(".viewer");!r.photoOnly&&a()&&import("./c-C2BQJ7JG.js").then(({mountViewer:e})=>e(o.querySelector("canvas"),r,{dragEl:o,onReady:()=>setTimeout(()=>o.classList.add("live"),120)})).catch(e=>console.warn("3D unavailable, photo stays",e));
